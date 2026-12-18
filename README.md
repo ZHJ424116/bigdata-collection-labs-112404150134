@@ -4,8 +4,8 @@
 - 学号：112404150134
 - 班级：软件1241
 
-GitHub 用户名：请填写自己的 GitHub 用户名
-仓库地址：https://github.com/你的用户名/bigdata-collection-labs-112404150134
+GitHub 用户名：ZHJ424116
+仓库地址：https://github.com/ZHJ424116/bigdata-collection-labs-112404150134
 
 ## 仓库说明
 
@@ -15,3 +15,6 @@ GitHub 用户名：请填写自己的 GitHub 用户名
   - 案例1：贝壳网房源信息爬取（house 项目，爬虫 shell）
   - 案例2：古诗文网唐诗三百首爬取（shici 项目，爬虫 tangshi）
   - 实验报告：大数据采集与处理实验报告-5.docx
+- `lab06/`：实验6 药品销售数据分析（pandas）
+  - 数据读取清洗、实收金额统计、单价与折扣计算、按商品分组统计销量
+  - 实验报告：大数据采集与处理实验报告-6.docx
