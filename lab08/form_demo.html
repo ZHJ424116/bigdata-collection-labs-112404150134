@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>表单交互测试页</title>
+    <style>
+        body { font-family: "Microsoft YaHei", sans-serif; background: #f5f7fa; padding: 40px; }
+        .card { max-width: 520px; background: #fff; padding: 28px 36px; border-radius: 10px;
+                box-shadow: 0 2px 12px rgba(0,0,0,.08); }
+        h2 { margin-top: 0; color: #2c3e50; }
+        label { display: block; margin: 16px 0 6px; font-weight: 600; }
+        input[type="text"], select { width: 100%; padding: 8px 10px; box-sizing: border-box;
+                border: 1px solid #ccd3db; border-radius: 4px; font-size: 14px; }
+        .agree { display: flex; align-items: center; gap: 8px; margin: 18px 0; font-weight: 400; }
+        button { background: #2d7ff9; color: #fff; border: none; padding: 10px 28px;
+                 border-radius: 4px; font-size: 15px; cursor: pointer; }
+        button:hover { background: #1668e3; }
+        #result { margin-top: 20px; padding: 12px; background: #eef5ff; border-left: 4px solid #2d7ff9;
+                  color: #1f4e79; min-height: 20px; }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h2>表单交互测试页（form_demo.html）</h2>
+    <form id="user-form" onsubmit="return false;">
+        <label for="username">用户名</label>
+        <input type="text" id="username" placeholder="请输入用户名">
+
+        <label for="city">所在城市</label>
+        <select id="city">
+            <option value="beijing">北京</option>
+            <option value="shanghai">上海</option>
+            <option value="guangzhou">广州</option>
+        </select>
+
+        <div class="agree">
+            <input type="checkbox" id="agreement">
+            <span>我已阅读并同意协议</span>
+        </div>
+
+        <button type="submit" id="submit">提交</button>
+    </form>
+    <p id="result"></p>
+</div>
+<script>
+    document.getElementById('user-form').addEventListener('submit', function () {
+        const name = document.getElementById('username').value;
+        const city = document.getElementById('city').options[document.getElementById('city').selectedIndex].text;
+        const agreed = document.getElementById('agreement').checked;
+        document.getElementById('result').innerText =
+            '提交成功：用户名=' + name + '，城市=' + city + '，已同意协议=' + agreed;
+    });
+</script>
+</body>
+</html>
